@@ -19,24 +19,25 @@ public class FirstAndLast
 
 	public void setString()
 	{
-		word = "null";
+		word = test;
 	}
 
-	public String getFirst(String s)
+	public String getFirst()
 	{
-		String first = out.print(s.charAt(0));
+		System.out.print("word :: " + word +"\n");
+		String first = word.substring(0, 1);
 		return first;
 	}
 	
-	public String getLast(String s)
+	public char getLast()
 	{
-		String last = out.print(s.charAt(s.length));
+		char last = word.charAt(word.length() - 1);
 		return last;
 	}
 
  	public String toString()
  	{
  		String output= word;
- 		return "word :: " + output + "\n";
+ 		return output;
 	}
 }
